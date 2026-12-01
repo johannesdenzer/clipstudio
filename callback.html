@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>ClipStudio – Anmeldung</title>
+</head>
+<body style="font-family:Segoe UI,Arial,sans-serif;background:#0d1117;color:#e6edf3;display:flex;align-items:center;justify-content:center;height:100vh;margin:0">
+<div style="text-align:center;max-width:520px;padding:24px">
+<h2>Anmeldung wird an ClipStudio übergeben …</h2>
+<p>Dieses Fenster leitet nur an das ClipStudio-Programm auf deinem eigenen PC weiter (localhost). Es werden hier keine Daten gespeichert.</p>
+</div>
+<script>
+  // Code/Fehler unverändert an das lokale ClipStudio weiterreichen
+  location.replace("http://localhost:3456/callback" + location.search);
+</script>
+</body>
+</html>
